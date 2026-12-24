@@ -1,0 +1,12 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.mp4
+*.mov
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.webp
+.DS_Store
